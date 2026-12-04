@@ -94,7 +94,7 @@ cd CampusFix
 Open MySQL Workbench or MySQL Command Line and execute:
 
 ```sql
-CREATE DATABASE campusfix_db;
+CREATE DATABASE campusfix1_db;
 ```
 
 Create the required application tables and relationships using the project's database schema.
